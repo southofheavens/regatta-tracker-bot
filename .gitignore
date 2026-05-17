@@ -1,0 +1,9 @@
+/build
+
+.vscode/
+
+subprojects/*
+!subprojects/rgt-devkit.wrap
+
+.env
+.DS_Store
